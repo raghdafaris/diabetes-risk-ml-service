@@ -1,0 +1,85 @@
+{
+  "model_version": "20261205-213000",
+  "model_name": "class_weighted_svm",
+  "package_version": "1.0.0",
+  "trained_at": "2026-12-05T21:30:00+00:00",
+  "features": [
+    "pregnancies",
+    "glucose",
+    "blood_pressure",
+    "skin_thickness",
+    "insulin",
+    "bmi",
+    "diabetes_pedigree",
+    "age"
+  ],
+  "threshold": 0.37,
+  "positive_label": "diabetes",
+  "training_rows": 768,
+  "positive_rate": 0.349,
+  "data_sha256": "af4cc48c930449faee5db0ff18a251f65234837004b5b4ebaa005e516aecdbc7",
+  "cv_comparison": {
+    "logistic_regression": {
+      "g_mean": 0.7433,
+      "g_mean_std": 0.0338,
+      "sensitivity": 0.7201,
+      "sensitivity_std": 0.0525,
+      "specificity": 0.77,
+      "specificity_std": 0.0594,
+      "precision": 0.6318,
+      "precision_std": 0.057,
+      "f1": 0.6708,
+      "f1_std": 0.0402,
+      "accuracy": 0.7526,
+      "accuracy_std": 0.0376,
+      "roc_auc": 0.8364,
+      "roc_auc_std": 0.0303
+    },
+    "class_weighted_svm": {
+      "g_mean": 0.7507,
+      "g_mean_std": 0.0288,
+      "sensitivity": 0.7725,
+      "sensitivity_std": 0.0424,
+      "specificity": 0.732,
+      "specificity_std": 0.0579,
+      "precision": 0.611,
+      "precision_std": 0.0457,
+      "f1": 0.6806,
+      "f1_std": 0.031,
+      "accuracy": 0.7461,
+      "accuracy_std": 0.0342,
+      "roc_auc": 0.8268,
+      "roc_auc_std": 0.0307
+    },
+    "adaboost_svm": {
+      "g_mean": 0.7393,
+      "g_mean_std": 0.0335,
+      "sensitivity": 0.7189,
+      "sensitivity_std": 0.0535,
+      "specificity": 0.764,
+      "specificity_std": 0.0687,
+      "precision": 0.6272,
+      "precision_std": 0.0633,
+      "f1": 0.6669,
+      "f1_std": 0.0399,
+      "accuracy": 0.7482,
+      "accuracy_std": 0.0403,
+      "roc_auc": 0.8081,
+      "roc_auc_std": 0.039
+    }
+  },
+  "selected_out_of_fold_metrics": {
+    "g_mean": 0.7515,
+    "sensitivity": 0.7612,
+    "specificity": 0.742,
+    "precision": 0.6126,
+    "f1": 0.6789,
+    "accuracy": 0.7487,
+    "roc_auc": 0.8221
+  },
+  "environment": {
+    "python": "3.13.18",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.3"
+  }
+}

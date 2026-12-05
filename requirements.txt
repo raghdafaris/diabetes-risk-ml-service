@@ -1,0 +1,9 @@
+# Runtime. scikit-learn is pinned to the version the saved model was trained with.
+scikit-learn==1.9.1
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+joblib==1.6.0
+pydantic==2.13.5
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
